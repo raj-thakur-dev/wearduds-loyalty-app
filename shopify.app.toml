@@ -23,6 +23,11 @@ url = "https://wearduds-club.onrender.com/proxy"
 subpath = "loyalty"
 prefix = "apps"
 
+# Storefront code only calls the store's own domain (cart endpoints and the app
+# proxy) and assets Shopify serves, so there are no external servers to declare.
+[network_access]
+allowed_sources = []
+
 [webhooks]
 api_version = "2026-07"
 
